@@ -1,8 +1,10 @@
 # Activation-Based Examples for Explainability in Semantic Segmentation of SAR Imagery
 
-This repository contains the implementation for the paper "Activation-Based Examples for Explainability in Semantic Segmentation of SAR Imagery".
+This repository contains the implementation for the paper ["Activation-based examples for explainability in semantic segmentation of SAR imagery"](https://doi.org/10.1016/j.isprsjprs.2026.11.019), published in the *ISPRS Journal of Photogrammetry and Remote Sensing*.
 
-The project implements a framework utilizing examples and retrieving the highest matching ones for a query based on the activations through different neural network layers.
+![Examples retrieved for a query region](assets/teaser.png)
+
+The project implements a framework utilizing examples and retrieving the highest matching ones for a query based on the activations through different neural network layers. A prediction is explained by retrieving reference regions that induce internal activations similar to those of a given query region. The approach operates directly in the model's feature space.
 
 ## Installation
 
@@ -127,3 +129,22 @@ To use the **reBEN dataset** for training or evaluation, follow these steps to d
 #### Step 2: Convert to LMDB format using `rico-hdl`
 - Install `rico-hdl` by following the instructions at [rico-hdl GitHub repository](https://github.com/kai-tub/rico-hdl).
 - Store the required files according to the [Project Structure](#project-structure) section.
+
+## Citation
+
+If you use this code in your research, please cite our [paper](https://doi.org/10.1016/j.isprsjprs.2026.11.019):
+
+```bibtex
+@article{SANNE202770,
+  title    = {Activation-based examples for explainability in semantic segmentation of SAR imagery},
+  journal  = {ISPRS Journal of Photogrammetry and Remote Sensing},
+  volume   = {244},
+  pages    = {70-85},
+  year     = {2027},
+  issn     = {0924-2716},
+  doi      = {https://doi.org/10.1016/j.isprsjprs.2026.11.019},
+  url      = {https://www.sciencedirect.com/science/article/pii/S0924271626005757},
+  author   = {Janes Luc Sanne and Ronny Hänsch},
+  keywords = {Deep learning, Explainable AI, Semantic segmentation, Synthetic aperture radar}
+}
+```
